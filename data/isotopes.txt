@@ -1,0 +1,6 @@
+isotope initial_atoms half_life_yr decay_time_yr
+Co-60 1.0e20 5.27 10.54
+Cs-137 5.0e20 30.17 30.17
+Sr-90 2.5e20 28.80 57.60
+H-3 8.0e19 12.32 24.64
+Pu-238 1.0e21 87.70 100.0
